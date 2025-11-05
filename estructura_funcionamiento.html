@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Índice de Contenido - Estructura y Funcionamiento</title>
+    <style>
+        /* 🎨 Estilos Generales y Fondo Mejorado */
+        body {
+            /* Fondo celeste con degradado más visible y patrón sutil */
+            background-color: #87CEEB; 
+            font-family: 'Arial', sans-serif;
+            margin: 0;
+            padding: 30px;
+            color: #000;
+            background-image: linear-gradient(135deg, #87CEEB 25%, #B0E0E6 25%, #B0E0E6 50%, #87CEEB 50%, #87CEEB 75%, #B0E0E6 75%, #B0E0E6 100%);
+            background-size: 40px 40px; /* Tamaño del patrón de rayas/cuadros sutiles */
+            background-attachment: fixed;
+            text-align: center;
+        }
+
+        /* 🖼️ Marco Decorativo (Contenedor Principal) */
+        .contenedor-principal {
+            max-width: 800px; 
+            margin: 40px auto;
+            padding: 40px;
+            background-color: rgba(255, 255, 255, 0.98); /* Fondo blanco casi opaco */
+            
+            /* Marco con efecto 3D */
+            border: 8px outset #4682B4; /* Borde exterior con relieve */
+            border-radius: 20px; 
+            box-shadow: 0 8px 15px rgba(0, 0, 0, 0.3); /* Sombra intensa */
+        }
+
+        /* ✒️ Título principal (ÍNDICE) */
+        .titulo-principal {
+            color: #0000FF; /* Azul puro */
+            font-size: 38px;
+            font-weight: bold;
+            margin-bottom: 40px;
+            text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.2);
+        }
+
+        /* 📋 Estilo de los Temas (Enlaces) */
+        .tema-link {
+            display: block; /* Para centrar y controlar el tamaño */
+            font-size: 24px;
+            font-weight: bold;
+            margin: 20px auto;
+            padding: 15px;
+            
+            /* Enlace en Rojo y Negrita */
+            color: #FF0000; 
+            text-decoration: none; /* Quitar subrayado */
+            
+            /* Efecto visual de fondo para el enlace */
+            background-color: #FFF0F5; /* Fondo rosa pálido */
+            border-bottom: 3px solid #FF0000;
+            border-radius: 5px;
+            width: fit-content; /* Ajusta el ancho al contenido */
+            transition: transform 0.3s, background-color 0.3s;
+        }
+
+        /* Efecto al pasar el ratón */
+        .tema-link:hover {
+            background-color: #FFD700; /* Fondo amarillo dorado */
+            color: #8B0000; /* Rojo oscuro al pasar el ratón */
+            transform: scale(1.05); /* Ligeramente más grande */
+        }
+    </style>
+</head>
+<body>
+
+    <div class="contenedor-principal">
+
+        <h1 class="titulo-principal">ÍNDICE</h1>
+        
+        <a href="tema1_infraestructura.html" class="tema-link">Tema 1: Infraestructura Física y Conectividad</a>
+        
+        <a href="tema2_protocolos.html" class="tema-link">Tema 2: Protocolos Fundamentales y Arquitectura</a>
+        
+        <a href="tema3_dominios.html" class="tema-link">Tema 3: Nombres de Dominio y Servicios Clave</a>
+        
+        <a href="tema4_transmision.html" class="tema-link">Tema 4: Transmisión de Datos: Paquetes y Enrutamiento</a>
+        
+        <br><br>
+
+        <div style="margin-top: 30px;">
+            <a href="pagina de presentacion.html" style="font-size: 18px; color: #4682B4; text-decoration: none;">
+                &#8592; Regresar a la portada
+            </a>
+        </div>
+
+    </div>
+
+</body>
+</html>

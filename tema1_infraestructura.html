@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tema 1: Infraestructura Física y Conectividad</title>
+    <style>
+        /* [MISMO CSS DE ESTILOS Y MARCOS] */
+        body {
+            background-color: #87CEEB; 
+            font-family: 'Arial', sans-serif;
+            margin: 0;
+            padding: 30px;
+            color: #000;
+            background-image: linear-gradient(135deg, #87CEEB 25%, #B0E0E6 25%, #B0E0E6 50%, #87CEEB 50%, #87CEEB 75%, #B0E0E6 75%, #B0E0E6 100%);
+            background-size: 40px 40px; 
+            background-attachment: fixed;
+            text-align: center;
+        }
+
+        .contenedor-principal {
+            max-width: 1100px; 
+            margin: 30px auto;
+            padding: 30px;
+            background-color: rgba(255, 255, 255, 0.98); 
+            border: 8px outset #4682B4; 
+            border-radius: 20px; 
+            box-shadow: 0 8px 15px rgba(0, 0, 0, 0.3); 
+        }
+
+        .titulo-principal {
+            color: #0000FF; 
+            font-size: 38px;
+            font-weight: bold;
+            margin-bottom: 30px;
+            text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.2);
+        }
+
+        .tabla-contenido {
+            width: 100%;
+            border-collapse: collapse;
+            table-layout: fixed; 
+        }
+        
+        .tabla-contenido td {
+            padding: 15px;
+            vertical-align: top;
+            width: 50%; 
+        }
+
+        .imagen-ajustable {
+            max-width: 100%; 
+            height: auto;
+            border: 5px solid #ADD8E6; 
+            border-radius: 10px;
+        }
+
+        .columna-texto {
+            text-align: center;
+        }
+
+        .titulo-columna {
+            font-size: 24px;
+            font-weight: bold;
+            color: #4682B4; 
+            margin-bottom: 15px;
+        }
+
+        .parrafo-justificado {
+            text-align: justify; 
+            font-size: 18px;
+            line-height: 1.6;
+            margin: 0 auto;
+            max-width: 450px; 
+        }
+
+        .espacio {
+            height: 30px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="contenedor-principal">
+
+        <h1 class="titulo-principal">Tema 1:</h1>
+        
+        <table class="tabla-contenido">
+            <tr>
+                <td>
+                    <img src="infraestructura.jpg" alt="Infraestructura Física de Internet" class="imagen-ajustable">
+                </td>
+
+                <td class="columna-texto">
+                    <h2 class="titulo-columna">Infraestructura Física y Conectividad</h2>
+                    
+                    <div class="parrafo-justificado">
+                        <p>
+                            Este subtema se centra en los componentes tangibles que hacen posible el Internet:
+                        </p>
+                        <ul>
+                            <li>
+                                <strong>Medios de Transmisión:</strong> Cómo se mueven los datos. Esto incluye los cables de fibra óptica submarinos y terrestres (la "columna vertebral" del Internet), cables de cobre y la comunicación inalámbrica (Wi-Fi, satélite).
+                            </li>
+                            <li>
+                                <strong>Hardware de Red:</strong> Los dispositivos que dirigen el tráfico. Incluye routers, switches y servidores que almacenan y distribuyen información.
+                            </li>
+                            <li>
+                                <strong>Puntos de Intercambio de Internet (IXP):</strong> Las ubicaciones físicas donde las grandes redes se conectan para intercambiar tráfico de manera eficiente.
+                            </li>
+                        </ul>
+                    </div>
+                </td>
+            </tr>
+        </table>
+        
+        <div class="espacio"></div>
+        <div class="espacio"></div>
+        <div class="espacio"></div>
+
+        <div style="text-align: center;">
+            <a href="tema2_protocolos.html" style="font-size: 22px; color: #0000FF; font-weight: bold; text-decoration: none;">
+                &#8594; Tema 2: Protocolos Fundamentales y Arquitectura
+            </a>
+        </div>
+        
+        <br>
+        <a href="estructura_funcionamiento.html" style="font-size: 16px; color: #4682B4;">&#8592; Regresar al Índice de Temas</a>
+
+    </div>
+
+</body>
+</html>

@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Proyecto de Páginas Web</title>
+    <style>
+        /* 🎨 Estilos Generales de la Página */
+        body {
+            background-color: #87CEEB; /* Fondo celeste (Light Sky Blue) */
+            font-family: 'Arial', sans-serif;
+            text-align: center;
+            margin: 0;
+            padding: 30px;
+        }
+
+        /* 🖼️ Contenedor de Logos (Encabezado) */
+        .encabezado {
+            display: flex;
+            justify-content: space-between; /* Mueve los logos a los extremos */
+            align-items: center;
+            padding: 10px 0;
+            margin-bottom: 40px;
+        }
+
+        /* 📏 Estilo para los Logos */
+        .logo {
+            /* IMPORTANTE: Reemplaza "ruta/logo1.png" y "ruta/logo2.png" con las rutas reales de tus imágenes */
+            max-width: 150px; /* Ajusta el ancho de la imagen */
+            height: auto; /* Mantiene la proporción */
+        }
+
+        /* 🖋️ Estilo de Títulos Principales */
+        .titulo-principal {
+            color: #000000; /* Letra negra */
+            font-size: 24px;
+            font-weight: bold;
+            /* Sombreado Amarillo (utilizamos text-shadow) */
+            text-shadow: 2px 2px 4px #FFFF00; /* Sombra: desplazamiento X, desplazamiento Y, desenfoque, color amarillo */
+            margin: 10px 0;
+        }
+
+        /* 📝 Estilo para Títulos Secundarios (Información del Proyecto) */
+        .titulo-secundario {
+            color: #000000;
+            font-size: 18px;
+            margin: 8px 0;
+        }
+
+        /* 🔗 Estilo para el Enlace */
+        .enlace-container {
+            margin-top: 50px; /* Separación vertical */
+        }
+    </style>
+</head>
+<body>
+
+    <div class="encabezado">
+        <img src="ruta/logo1.png" alt="Logo Izquierda" class="logo">
+        
+        <img src="ruta/logo2.png" alt="Logo Derecha" class="logo">
+    </div>
+
+    <h1 class="titulo-principal">Ministerio de Educación</h1>
+    <h1 class="titulo-principal">Colegio Félix Olivares Contreras</h1>
+    <h1 class="titulo-principal">Proyecto de páginas web</h1>
+
+    <br><br><br> <h2 class="titulo-secundario">Tema: Estructura y Funcionamiento del Internet</h2>
+    <h2 class="titulo-secundario">Participantes:</h2>
+    
+    <h3 class="titulo-secundario">Celeste Martínez</h3>
+    <h3 class="titulo-secundario">Nelly Abrego</h3>
+    <h3 class="titulo-secundario">Egdar Caballero</h3>
+ 
+    <h2 class="titulo-secundario">Tecnología de la Información</h2>
+    <h2 class="titulo-secundario">Profesor: Eliseo Gálvez</h2>
+    <h2 class="titulo-secundario">Grado X°I</h2>
+    <h2 class="titulo-secundario">Fecha: 4 de Noviembre del 2025</h2>
+
+    <div style="height: 30px;"></div> <div style="height: 30px;"></div> <div style="height: 30px;"></div> <div class="enlace-container">
+        <a href="nombre_de_la_otra_pagina.html" target="_blank" style="font-size: 20px; color: blue;">**Ir a la siguiente página del Proyecto**</a>
+    </div>
+
+</body>
+</html>
